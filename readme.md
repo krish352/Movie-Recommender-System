@@ -53,7 +53,7 @@ The goal of this project is to develop a robust movie recommendation engine that
 
 ## Deployment
 
-- The complete system is deployed as a [Streamlit Web App](https://movie-recommendation-system-deploy.streamlit.app/)
+- The complete system is deployed as a [Streamlit Web App](https://movie-recommender-system-sagar2.streamlit.app/)
 
 ## Contributors
 
